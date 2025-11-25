@@ -1,0 +1,87 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Rubik+80s+Fade&family=Smooch+Sans:wght@100..900&display=swap');
+
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    background-color: aliceblue;
+    margin: 0;
+}
+#encabezado-principal{
+    font-family: "League Spartan", sans-serif;
+    background-color: #000000;
+    color: white;
+    padding: 20px; 
+    text-align: center; 
+}
+.seccion{
+    font-family: "Smooch Sans", sans-serif;
+     background: white;
+     margin: 10px;
+     padding: 15px;
+     border-radius: 20px;
+     box-shadow: 0px 0px 10px #0003;
+     text-align: center;
+}
+
+.tarjeta{
+    background-color: rgb(201, 195, 231); 
+    padding: 15px; 
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+.tarjeta1{
+    background-color: rgb(178, 223, 236); 
+    padding: 15px; 
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+#formulario-contacto input{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 7px;
+}
+.btn-principal{
+    background-color: rgb(53, 58, 55);
+    color: white;
+    border: none;
+    padding: 10px;
+}
+#pie-pagina{
+    background: #3a3636;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+.img{
+    width: 50%;
+    height: 50%;
+
+}
+.texto1{
+    align-items: center;
+    justify-content: center;
+    gap: 0%;
+    flex-direction: row;
+
+
+}
+body{
+    background-color: rgb(44, 39, 117);
+}
+.img1{
+    width: 50%;
+    height: 50%;
+    padding: 30px;
+}
+
+header{
+    width: 100%;
+    height: 350%;
+}
